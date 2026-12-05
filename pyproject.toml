@@ -37,13 +37,13 @@ Repository = "https://github.com/lemonyte/mqtt-udp"
 
 [dependency-groups]
 dev = [
-    "paho-mqtt~=2.1.0",
+    "paho-mqtt>=2.1,<2.3",
     "prek>=0.3.8,<0.6.0",
 ]
 docs = [
     "mkdocstrings-python~=2.0.9",
-    "ruff~=0.16.10",
-    "zensical~=0.0.67",
+    "ruff>=0.16.10,<0.18.0",
+    "zensical>=0.0.67,<0.2.0",
 ]
 
 [build-system]
